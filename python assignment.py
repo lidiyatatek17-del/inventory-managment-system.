@@ -472,9 +472,10 @@ class InventoryApp(ctk.CTk):
     def show_dashboard(self):
         self.page_title.configure(text="Inventory Dashboard")
         self.refresh_dashboard()
-    def show_products(self):
-        self.page_title.configure(text="Product Management")
-        self.refresh_table()
+def show_products(self):
+    self.page_title.configure(text="Product Management")
+    self.refresh_table()
+    self.search_entry.delete(0, tk.END)
 if __name__ == "__main__":
     app = InventoryApp()
     app.mainloop()
